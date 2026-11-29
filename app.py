@@ -14,6 +14,16 @@ if ROOT_DIR not in sys.path:
 
 from forge.ui.app import app
 
+# ZeroGPU safeguard in case the Space hardware was initialized with ZeroGPU
+try:
+    import spaces
+    @spaces.GPU
+    def _zerogpu_init():
+        return True
+    _zerogpu_init()
+except Exception:
+    pass
+
 # For Hugging Face Spaces running with Gradio SDK:
 # Mount a minimal Gradio interface to satisfy Gradio Space hooks while keeping our custom UI on /
 try:
