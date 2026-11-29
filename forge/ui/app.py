@@ -1279,7 +1279,7 @@ def index_page():
                 const res = await fetch(`/api/runs/${currentRun}/document/${filename}`);
                 if (!res.ok) throw new Error('File not found in active corpus');
                 const data = await res.json();
-                contentElem.innerText = data.content + (data.truncated ? '\n\n[... Remaining content truncated for preview ...]' : '');
+                contentElem.innerText = data.content + (data.truncated ? '\\n\\n[... Remaining content truncated for preview ...]' : '');
             } catch (err) {
                 contentElem.innerText = `Could not load source text: ${err.message}`;
             }
