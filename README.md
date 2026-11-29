@@ -1,6 +1,5 @@
 # ForgeAI · The Agent That Builds Agents
 
-> **OceanAI — Jr. GenAI Engineer Campus Recruitment Submission**  
 > *A self-contained autonomous agent factory that converts a single-paragraph brief and raw document folder into a verified, tested, and self-optimizing production agent — with honest quality reporting and zero reliance on external API keys.*
 
 ---
