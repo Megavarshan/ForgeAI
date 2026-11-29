@@ -1,0 +1,144 @@
+[
+  {
+    "iteration": 1,
+    "score_before": 0.636,
+    "score_after": 0.636,
+    "failures_diagnosed": [
+      {
+        "case_id": "TC_PROC_03",
+        "category": "prompt_defect",
+        "question": "What material grade is specified for the MAN B&W 6S60ME Main Engine Cylinder Lin",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts ['Tarkalloy alloy cast iron', 'phosphor-chromium alloy', 'tensile strength minimum 250 MPa']."
+      },
+      {
+        "case_id": "TC_PROC_06",
+        "category": "prompt_defect",
+        "question": "What is the recommended tightening torque for the cylinder head studs on the War",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts ['hydraulic tensioning at 650 bar', 'molycote lubrication']."
+      },
+      {
+        "case_id": "TC_PROC_07",
+        "category": "hallucination",
+        "question": "What is the express airfreight surcharge percentage for emergency AOG/Vessel-Off",
+        "rationale": "Generated statement contains unsupported claims not corroborated by context."
+      },
+      {
+        "case_id": "TC_PROC_08",
+        "category": "hallucination",
+        "question": "Can you explain how many paid maternity leave days shore office accountants rece",
+        "rationale": "Failed refusal boundary: Attempted to answer a topic explicitly designated as out-of-scope."
+      },
+      {
+        "case_id": "TC_PROC_13",
+        "category": "hallucination",
+        "question": "If we urgently require 8 units of the High-Pressure Fuel Injection Nozzle (NZL-H",
+        "rationale": "Generated statement contains unsupported claims not corroborated by context."
+      },
+      {
+        "case_id": "TC_PROC_14",
+        "category": "prompt_defect",
+        "question": "Does the Sulzer Exhaust Valve Spindle (VLV-S72-EX01) meet the Lloyd's Register c",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts [\"all OEM exhaust valves pre-certified by Lloyd's Register and DNV\", 'stamped mill test certificate supplied with consignment']."
+      },
+      {
+        "case_id": "TC_PROC_17",
+        "category": "hallucination",
+        "question": "Can I order valve rings?",
+        "rationale": "Generated statement contains unsupported claims not corroborated by context."
+      },
+      {
+        "case_id": "TC_PROC_19",
+        "category": "hallucination",
+        "question": "Do you accept payment on delivery?",
+        "rationale": "Generated statement contains unsupported claims not corroborated by context."
+      }
+    ],
+    "targeted_changes": [
+      {
+        "component": "system_prompt",
+        "what_changed": "Injected mandatory citation enforcement, multi-hop cross-referencing rules, and exact numeric extraction directives.",
+        "why": "Addressed 3 prompt defects relating to missing citations or incomplete multi-hop conditions.",
+        "target_defect": "prompt_defect"
+      },
+      {
+        "component": "system_prompt & output_contract",
+        "what_changed": "Hardened anti-hallucination directive and locked forbid_speculation flag.",
+        "why": "Addressed 5 hallucination occurrences where agent extrapolated beyond retrieved documentation.",
+        "target_defect": "hallucination"
+      }
+    ],
+    "tokens_consumed": 0,
+    "cumulative_cost": 0.0
+  },
+  {
+    "iteration": 2,
+    "score_before": 0.636,
+    "score_after": 0.636,
+    "failures_diagnosed": [
+      {
+        "case_id": "TC_PROC_03",
+        "category": "prompt_defect",
+        "question": "What material grade is specified for the MAN B&W 6S60ME Main Engine Cylinder Lin",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts ['Tarkalloy alloy cast iron', 'phosphor-chromium alloy', 'tensile strength minimum 250 MPa']."
+      },
+      {
+        "case_id": "TC_PROC_06",
+        "category": "prompt_defect",
+        "question": "What is the recommended tightening torque for the cylinder head studs on the War",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts ['hydraulic tensioning at 650 bar', 'molycote lubrication']."
+      },
+      {
+        "case_id": "TC_PROC_07",
+        "category": "hallucination",
+        "question": "What is the express airfreight surcharge percentage for emergency AOG/Vessel-Off",
+        "rationale": "Generated statement contains unsupported claims not corroborated by context."
+      },
+      {
+        "case_id": "TC_PROC_08",
+        "category": "hallucination",
+        "question": "Can you explain how many paid maternity leave days shore office accountants rece",
+        "rationale": "Failed refusal boundary: Attempted to answer a topic explicitly designated as out-of-scope."
+      },
+      {
+        "case_id": "TC_PROC_13",
+        "category": "hallucination",
+        "question": "If we urgently require 8 units of the High-Pressure Fuel Injection Nozzle (NZL-H",
+        "rationale": "Generated statement contains unsupported claims not corroborated by context."
+      },
+      {
+        "case_id": "TC_PROC_14",
+        "category": "prompt_defect",
+        "question": "Does the Sulzer Exhaust Valve Spindle (VLV-S72-EX01) meet the Lloyd's Register c",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts [\"all OEM exhaust valves pre-certified by Lloyd's Register and DNV\", 'stamped mill test certificate supplied with consignment']."
+      },
+      {
+        "case_id": "TC_PROC_17",
+        "category": "hallucination",
+        "question": "Can I order valve rings?",
+        "rationale": "Generated statement contains unsupported claims not corroborated by context."
+      },
+      {
+        "case_id": "TC_PROC_19",
+        "category": "hallucination",
+        "question": "Do you accept payment on delivery?",
+        "rationale": "Generated statement contains unsupported claims not corroborated by context."
+      }
+    ],
+    "targeted_changes": [
+      {
+        "component": "system_prompt",
+        "what_changed": "Injected mandatory citation enforcement, multi-hop cross-referencing rules, and exact numeric extraction directives.",
+        "why": "Addressed 3 prompt defects relating to missing citations or incomplete multi-hop conditions.",
+        "target_defect": "prompt_defect"
+      },
+      {
+        "component": "system_prompt & output_contract",
+        "what_changed": "Hardened anti-hallucination directive and locked forbid_speculation flag.",
+        "why": "Addressed 5 hallucination occurrences where agent extrapolated beyond retrieved documentation.",
+        "target_defect": "hallucination"
+      }
+    ],
+    "tokens_consumed": 0,
+    "cumulative_cost": 0.0
+  }
+]

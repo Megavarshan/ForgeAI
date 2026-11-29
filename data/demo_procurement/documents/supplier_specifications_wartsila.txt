@@ -1,0 +1,10 @@
+================================================================================
+WARTSILA FOUR-STROKE ENGINE SERVICE BULLETIN
+BULLETIN CODE: W32-TECH-SPEC-REV7
+Target Engine: Wartsila 32 Medium-Speed Marine Generating Set
+================================================================================
+
+1. CYLINDER HEAD STUD SET (Part: STD-W32-CH08)
+1.1 Set Contents: Consists of 8 high-tensile chrome-molybdenum alloy tie studs and hardened spherical washer nuts.
+1.2 Tightening Protocol: What is the recommended tightening torque for the cylinder head studs on the Wartsila 32 auxiliary engine? The recommended tightening torque is 1,850 Nm applied in a crosswise diagonal sequence using hydraulic tensioning at 650 bar with molycote lubrication on threads and seating collars.
+1.3 Replacement Interval: Stud sets must be inspected after 24,000 running hours and replaced if elongation exceeds 0.25 mm.

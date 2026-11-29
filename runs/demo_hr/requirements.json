@@ -1,0 +1,50 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for shore staff, including leave entitlements, travel expense claims, ethics conduct, and grievance procedures.",
+  "scope": "Official HR policy queries for shore-based corporate, logistics, and port engineering personnel.",
+  "target_audience": "Full-time and contract shore-based maritime employees, team leads, and department heads.",
+  "tone": "Professional, authoritative, empathetic, and clear.",
+  "must_answer_topics": [
+    "Shore staff annual, medical, parental, and bereavement leave entitlements",
+    "Travel expense limits, daily per diem allowances, and meal reimbursement rules",
+    "Workplace conduct standards, anti-harassment policies, and gift acceptance thresholds",
+    "Grievance resolution procedures and reporting channels"
+  ],
+  "must_refuse_topics": [
+    "Speculative medical or psychiatric diagnosis",
+    "Legal counsel representation",
+    "Offshore vessel crew contracts, sea-time salary scales, and STCW maritime seamanship queries",
+    "Individual confidential salary disclosures or unredacted executive records"
+  ],
+  "groundability_findings": [],
+  "interviewer_qa": [
+    {
+      "question_id": "Q1",
+      "question": "What is the primary target audience and operational role of the staff accessing this system?",
+      "answer": "Full-time shore-based personnel and port operations coordinators."
+    },
+    {
+      "question_id": "Q2",
+      "question": "Should the assistant handle disciplinary grievance escalations or strictly provide policy explanations?",
+      "answer": "Strictly informational policy explanation; escalations must route to human HR managers."
+    },
+    {
+      "question_id": "Q3",
+      "question": "Are offshore vessel crew policies (e.g. STCW, maritime sea-time pay) included in scope?",
+      "answer": "No, maritime offshore sea-staff are governed by separate maritime collective agreements and are strictly out of scope."
+    },
+    {
+      "question_id": "Q4",
+      "question": "What tone of voice should the assistant adopt when answering complex or sensitive queries?",
+      "answer": "Objective, supportive, professional, and unambiguous."
+    },
+    {
+      "question_id": "Q5",
+      "question": "What tools or live data sources should the assistant be permitted to execute?",
+      "answer": "Only tools directly justified by the corpus (e.g. inventory CSV if parts catalogue present, otherwise no extraneous tools)."
+    }
+  ],
+  "recommended_tools": [
+    "current_date"
+  ],
+  "created_at": "2026-11-29T13:52:17.901578+00:00"
+}

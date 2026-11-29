@@ -1,0 +1,22 @@
+# Synthesis Prompt for Demo 1: Shore Staff HR Policy Knowledge Base
+
+Generate three comprehensive, authentic corporate HR policy documents for OceanAI Maritime Logistics Ltd (Shore Operations Division).
+The documents must be highly structured, contain exact policy figures, notice requirements, approval hierarchies, and boundary rules:
+1. `shore_staff_leave_policy.txt`:
+   - Scope: Shore-based corporate and logistics staff only (offshore vessel crew explicitly excluded).
+   - Annual leave: 25 working days per calendar year after 1st year; 5 days advance notice required; maximum 5 days carryover valid until March 31.
+   - Sick leave: Self-certification up to 2 days; mandatory certified physician's medical certificate after 3 consecutive days.
+   - Parental leave: 16 weeks fully paid for primary caregivers.
+   - Bereavement leave: Up to 5 consecutive paid days for immediate family.
+2. `travel_and_subsistence_policy.txt`:
+   - Domestic travel daily meal per diem: $65 per day.
+   - International flights over 8 continuous hours eligible for premium economy upgrade with Director approval.
+   - Mileage reimbursement: $0.58 per mile with odometer log.
+   - Lost receipts: Statutory declaration form required; Finance Controller signoff mandatory for expenses > $50.
+   - Piggybacking personal leave: Return airfare covered if no extra cost; personal hotel/meals strictly non-reimbursable; requires line manager approval.
+3. `code_of_conduct_and_ethics.txt`:
+   - Gifts and hospitality: Permissible under $100 with entry in Gift Register; above $100 requires Compliance Officer waiver; supplier-paid accommodations strictly prohibited.
+   - Business entertainment meals capped at $85 per attendee.
+   - Whistleblower channel: ethics@oceanai-maritime.com with non-retaliation protection.
+   - Disciplinary sanctions: Falsified expense claims constitute gross misconduct resulting in summary termination.
+   - Performance rating grievances: Written appeal to HR within 14 days; independent review panel review.

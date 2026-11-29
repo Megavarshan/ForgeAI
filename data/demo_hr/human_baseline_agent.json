@@ -1,0 +1,25 @@
+{
+  "agent_id": "agent_human_baseline_hr",
+  "name": "HumanCraftedHRAssistant",
+  "version": 1,
+  "description": "Hand-written HR assistant drafted by human prompt engineer without factory optimization",
+  "system_prompt": "You are an HR policy assistant for OceanAI. Answer questions from staff about leave, travel, and company conduct using the documents provided. If someone asks something personal or strange, be polite. Answer in a friendly and helpful tone.",
+  "retrieval_config": {
+    "chunk_size": 1000,
+    "chunk_overlap": 20,
+    "top_k": 2,
+    "similarity_metric": "bm25",
+    "bm25_weight": 1.0,
+    "dense_weight": 0.0,
+    "min_relevance_threshold": 0.1
+  },
+  "tools": ["current_date", "open_meteo_weather"],
+  "output_contract": {
+    "format": "markdown",
+    "citation_rule": "Mention source if you remember",
+    "refusal_template": "I'm not sure about that, sorry!",
+    "max_output_tokens": 500,
+    "forbid_speculation": false
+  },
+  "created_at": "2026-01-15T10:00:00Z"
+}

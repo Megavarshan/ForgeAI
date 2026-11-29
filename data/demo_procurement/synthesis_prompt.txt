@@ -1,0 +1,10 @@
+# Synthesis Prompt for Demo 2: Ship-Spares Technical Procurement Assistant
+
+Generate a comprehensive marine engineering procurement dataset comprising:
+1. `catalogue.csv`: Marine spares inventory catalogue with headers:
+   Part_Number,Description,Manufacturer,Engine_Model,Unit_Price_USD,Stock_Qty,Depot_Location,Lead_Time_Days,MOQ,Class_Certification
+   Containing real maritime equipment: Sulzer RTA-72 Exhaust Valve Spindles, Alfa Laval Separator Seal Kits, MAN B&W 6S60ME Cylinder Liners, High-Pressure Fuel Nozzles, Hamworthy Emergency Bilge Pumps, Wartsila 32 Cylinder Head Studs, Valve Seat Rings.
+2. `supplier_specifications_man_bw.txt`: OEM metallurgical specifications (Tarkalloy alloy cast iron, 250 MPa tensile strength, Lloyd's 3.1 mill test certificates, 45-day factory backorder lead time).
+3. `supplier_specifications_pumps.txt`: Hamworthy pump warranty (24 months from commissioning, 30 months from delivery), Viton elastomer dual-service compatibility (HFO and lube oil up to 130°C).
+4. `supplier_specifications_wartsila.txt`: Wartsila 32 technical parameters (cylinder head studs torque: 1,850 Nm with hydraulic tensioning at 650 bar).
+5. `procurement_terms_and_conditions.txt`: Emergency airfreight expedite fee (25% surcharge for 24-hour dispatch), contractual liquidated damages (0.5% per calendar day capped at 10%), payment terms (Net 30 days; COD with 10% surcharge), return restocking fee (15% within 30 days), hazardous materials documentation (MSDS and IMO Dangerous Goods Declaration).

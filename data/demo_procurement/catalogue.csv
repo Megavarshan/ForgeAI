@@ -1,0 +1,11 @@
+Part_Number,Description,Manufacturer,Engine_Model,Unit_Price_USD,Stock_Qty,Depot_Location,Lead_Time_Days,MOQ,Class_Certification
+VLV-S72-EX01,Exhaust Valve Spindle,Sulzer / Winterthur,RTA-72,1450.00,12,Rotterdam Central Marine Depot,14,1,Lloyd's Register
+SLK-AL-CS90,Centrifugal Separator Seal Kit,Alfa Laval,S-900 / P-600,320.00,45,Singapore Regional Depot,5,5,DNV-GL
+LNR-MBW-6S60,Main Engine Cylinder Liner,MAN Energy Solutions,6S60ME-C,4800.00,4,Busan Marine Spares Yard,21,1,ABS / ClassNK
+NZL-HP-F900,High-Pressure Fuel Injection Nozzle,Woodward / OEM,Generic 4-Stroke Marine,420.00,18,Rotterdam Central Marine Depot,7,4,Lloyd's Register
+PMP-HW-EBP02,Emergency Bilge Pump Impeller & Casing,Hamworthy Marine,C200-E,890.00,8,Rotterdam Central Marine Depot,10,1,Bureau Veritas
+STD-W32-CH08,Cylinder Head Stud Set (8 Pcs),Wartsila,Wartsila 32,640.00,30,Singapore Regional Depot,6,2,DNV-GL
+RNG-S72-VR,Valve Seat Ring Upper,Sulzer / Winterthur,RTA-72,310.00,24,Rotterdam Central Marine Depot,8,2,Lloyd's Register
+RNG-M60-VR,Valve Seat Ring Lower,MAN Energy Solutions,6S60ME-C,340.00,15,Busan Marine Spares Yard,9,2,ABS
+FLT-HYD-50M,High-Flow Lube Oil Filter Cartridge,Boll & Kirch,BOLL-6.18,175.00,60,Singapore Regional Depot,3,10,Germanischer Lloyd
+GSK-TUR-TC09,Turbocharger Exhaust Gasket Kit,ABB Turbocharging,TPL-77,520.00,16,Rotterdam Central Marine Depot,12,1,ClassNK

@@ -1,0 +1,26 @@
+================================================================================
+OCEANAI MARITIME LOGISTICS GROUP
+STANDARD TERMS AND CONDITIONS FOR MARINE SPARES PROCUREMENT
+Contract Form: T&C-PROC-MAR-2026-A
+Authorized By: Chief Commercial Officer & Global Head of Procurement
+================================================================================
+
+1. ORDER CONFIRMATION & APPLICABILITY
+1.1 These terms govern all purchases of marine machinery, consumables, and spare parts across OceanAI chartered and managed vessels worldwide.
+
+7. EXPEDITED DISPATCH & EMERGENCY AIRFREIGHT SURCHARGE
+7.1 AOG / Vessel-Off-Hire Emergencies: What is the express airfreight surcharge percentage for emergency AOG/Vessel-Off-Hire procurement orders? In critical situations where vessel detention or port clearance delays are imminent, orders designated as 'Emergency Expedited' incur a 25% emergency expedition fee over standard catalogue prices. In return, the supplier guarantees handover to designated courier flights within 24 hours of PO confirmation.
+
+9. DELIVERY PERFORMANCE & LIQUIDATED DAMAGES
+9.1 On-Time Delivery: Suppliers must fulfill orders within the stated contractual lead times.
+9.4 Delay Penalties: What is the penalty rate assessed against a vendor if the Hamworthy Bilge Pump or other machinery delivery exceeds the contractual lead time by more than 10 days? In the event of unexcused delay, the purchaser is entitled to assess liquidated damages of 0.5% per calendar day of delay, capped at a maximum of 10% of total purchase order value.
+
+10. COMMERCIAL PAYMENT TERMS
+10.1 Standard Payment: Standard payment terms are Net 30 days from invoice date for approved fleet account holders.
+10.2 Cash on Delivery (COD): Do you accept payment on delivery? COD terms are strictly restricted to non-contracted emergency bunker/spares calls and require an upfront 10% cash surcharge.
+
+11. RETURN OF GOODS & RESTOCKING POLICY
+11.2 Restocking Fee: What is the returned goods restocking fee for non-defective parts returned within 30 days of receipt? Non-defective, unused parts in original unopened OEM packaging returned within 30 calendar days are subject to a 15% restocking fee. The customer pays return freight.
+
+13. DANGEROUS GOODS & HAZARDOUS CARGO COMPLIANCE
+13.1 Hazardous Shipments: What documentation must accompany hazardous marine chemical cleaning solvents or pressurized canisters during port delivery? All hazardous materials must be accompanied by an up-to-date Material Safety Data Sheet (MSDS), an IMO Dangerous Goods Declaration, and UN-approved packaging certified for maritime transit.

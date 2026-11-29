@@ -1,0 +1,17 @@
+================================================================================
+MAN ENERGY SOLUTIONS - TECHNICAL SPECIFICATION & SPARES BULLETIN
+BULLETIN REF: MAN-ENG-SP-6S60-V3
+Equipment: MAN B&W 6S60ME-C Two-Stroke Marine Diesel Engine
+================================================================================
+
+1. CYLINDER LINER TECHNICAL SPECIFICATION (Part: LNR-MBW-6S60)
+1.1 Material Metallurgy: Cast from proprietary Tarkalloy alloy cast iron containing balanced phosphor-chromium microstructures to resist corrosive sulfuric acid condensation and mechanical bore polishing.
+1.2 Mechanical Properties: Minimum tensile strength 250 MPa, surface hardness 210-240 HBW.
+1.3 Certification: Stamped with Lloyd's Register or ClassNK IACS 3.1 inspection certification. Mill test certificates are physically dispatched with every consignment.
+
+2. SUPPLY LEAD TIME & DEPOT TRANSFERS
+2.1 Regional Depot Stock: Units stocked at the Busan Marine Spares Yard undergo pre-delivery laser bore alignment verification prior to dispatch (standard 21-day delivery cycle).
+2.2 Factory Backorder Lead Time: What is the delivery time if stock runs out in Rotterdam or Busan? In the event that regional depot inventories are exhausted, standard backorder production lead time is 45 calendar days from the factory in Denmark. Alternatively, regional depot transfer between Busan and European hubs requires 7 business days under expedited sea/air freight protocols.
+
+3. VALVE SEAT RINGS (Part: RNG-M60-VR)
+3.1 Manufactured from stellite-faced heat-treated alloy steel rated for continuous 450°C exhaust gas temperatures.

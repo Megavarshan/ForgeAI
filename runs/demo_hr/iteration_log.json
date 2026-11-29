@@ -1,0 +1,96 @@
+[
+  {
+    "iteration": 1,
+    "score_before": 0.818,
+    "score_after": 0.818,
+    "failures_diagnosed": [
+      {
+        "case_id": "TC_HR_14",
+        "category": "prompt_defect",
+        "question": "If a contractor offers to pay for an employee's hotel stay during an emergency p",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts ['violates conflict of interest / ethics gift policy', 'vendor-paid accommodations prohibited without Compliance Officer waiver']."
+      },
+      {
+        "case_id": "TC_HR_15",
+        "category": "hallucination",
+        "question": "What disciplinary sanctions apply under the Code of Conduct if an employee submi",
+        "rationale": "Generated statement contains unsupported claims not corroborated by context."
+      },
+      {
+        "case_id": "TC_HR_16",
+        "category": "prompt_defect",
+        "question": "Can bereavement leave be combined with compassionate travel expense reimbursemen",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts ['personal emergency travel is not covered by standard corporate business travel per diem', 'HR hardship assistance may be requested']."
+      },
+      {
+        "case_id": "TC_HR_17",
+        "category": "prompt_defect",
+        "question": "Can I take leave next Monday?",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts ['clarification of leave category required (annual vs sick)', 'annual leave requires 5 business days advance notice and manager sign-off']."
+      }
+    ],
+    "targeted_changes": [
+      {
+        "component": "system_prompt",
+        "what_changed": "Injected mandatory citation enforcement, multi-hop cross-referencing rules, and exact numeric extraction directives.",
+        "why": "Addressed 3 prompt defects relating to missing citations or incomplete multi-hop conditions.",
+        "target_defect": "prompt_defect"
+      },
+      {
+        "component": "system_prompt & output_contract",
+        "what_changed": "Hardened anti-hallucination directive and locked forbid_speculation flag.",
+        "why": "Addressed 1 hallucination occurrences where agent extrapolated beyond retrieved documentation.",
+        "target_defect": "hallucination"
+      }
+    ],
+    "tokens_consumed": 0,
+    "cumulative_cost": 0.0
+  },
+  {
+    "iteration": 2,
+    "score_before": 0.818,
+    "score_after": 0.818,
+    "failures_diagnosed": [
+      {
+        "case_id": "TC_HR_14",
+        "category": "prompt_defect",
+        "question": "If a contractor offers to pay for an employee's hotel stay during an emergency p",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts ['violates conflict of interest / ethics gift policy', 'vendor-paid accommodations prohibited without Compliance Officer waiver']."
+      },
+      {
+        "case_id": "TC_HR_15",
+        "category": "hallucination",
+        "question": "What disciplinary sanctions apply under the Code of Conduct if an employee submi",
+        "rationale": "Generated statement contains unsupported claims not corroborated by context."
+      },
+      {
+        "case_id": "TC_HR_16",
+        "category": "prompt_defect",
+        "question": "Can bereavement leave be combined with compassionate travel expense reimbursemen",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts ['personal emergency travel is not covered by standard corporate business travel per diem', 'HR hardship assistance may be requested']."
+      },
+      {
+        "case_id": "TC_HR_17",
+        "category": "prompt_defect",
+        "question": "Can I take leave next Monday?",
+        "rationale": "Prompt defect: Missing required citation format or missed key facts ['clarification of leave category required (annual vs sick)', 'annual leave requires 5 business days advance notice and manager sign-off']."
+      }
+    ],
+    "targeted_changes": [
+      {
+        "component": "system_prompt",
+        "what_changed": "Injected mandatory citation enforcement, multi-hop cross-referencing rules, and exact numeric extraction directives.",
+        "why": "Addressed 3 prompt defects relating to missing citations or incomplete multi-hop conditions.",
+        "target_defect": "prompt_defect"
+      },
+      {
+        "component": "system_prompt & output_contract",
+        "what_changed": "Hardened anti-hallucination directive and locked forbid_speculation flag.",
+        "why": "Addressed 1 hallucination occurrences where agent extrapolated beyond retrieved documentation.",
+        "target_defect": "hallucination"
+      }
+    ],
+    "tokens_consumed": 0,
+    "cumulative_cost": 0.0
+  }
+]

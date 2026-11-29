@@ -1,0 +1,36 @@
+================================================================================
+OCEANAI MARITIME LOGISTICS GROUP
+POLICY DOCUMENT: POL-HR-042 - SHORE-BASED STAFF LEAVE ENTITLEMENTS
+Effective Date: 1 January 2026 | Document Version: 4.2
+Authorized By: Executive Committee & Vice President of People Operations
+================================================================================
+
+1. PURPOSE & JURISDICTIONAL SCOPE
+1.1 This policy establishes the official terms, rules, and procedures governing paid and unpaid leaves of absence for all permanent and fixed-term shore-based personnel employed at OceanAI headquarters, port offices, logistics hubs, and marine engineering workshops.
+1.2 CRITICAL EXCLUSION: This document explicitly excludes all offshore vessel sea-going personnel (including Masters, Chief Engineers, Deck Officers, and Seafarers). All sea-staff are governed by maritime collective bargaining agreements and the Maritime Labour Convention (MLC 2006).
+
+2. ANNUAL VACATION LEAVE
+2.1 Entitlement: Full-time shore-based personnel are entitled to 25 working days of paid annual leave per calendar year following the completion of their probationary period (first year of service).
+2.2 Notice Requirements: Annual leave requests of 5 consecutive days or more must be submitted through the HR Portal at least 10 working days in advance. Single-day leave requests require a minimum of 5 business days advance notice and formal line-manager approval.
+2.3 Blackout Periods: Operational departments (Vessel Traffic Control, Port Operations) may establish quarterly blackout periods during scheduled fleet drydockings.
+2.4 Combination with Official Travel: An employee traveling on official company business may combine personal annual leave days at the destination with prior line-manager approval. OceanAI covers the standard return airfare provided no added cost is incurred. However, lodging, meals, local transport, and personal incidentals incurred during annual leave days are strictly non-reimbursable.
+2.5 Carryover Provisions: Employees are encouraged to exhaust their annual vacation entitlement within the accrued calendar year. A maximum of 5 unused leave days can be carried over into the following calendar year, provided they are utilized prior to March 31st. Any untaken carryover days beyond March 31st will be forfeited without financial compensation.
+
+3. SICK AND MEDICAL LEAVE
+3.1 Paid Sick Leave: Permanent employees receive up to 15 paid sick leave days per calendar year.
+3.2 Notification: Employees unable to report to work due to acute illness or injury must notify their line manager before 08:30 local time on the first day of absence.
+3.3 Self-Certification: Absences of up to 2 consecutive business days may be self-certified through the HR portal.
+3.4 Medical Certification: Under the sick leave policy, after 3 consecutive days of illness, a certified physician's medical certificate from a licensed practitioner is mandatory upon return to work. Failure to supply a legitimate medical certificate results in unauthorized unpaid leave and may prompt disciplinary review.
+
+4. PARENTAL AND FAMILY LEAVE
+4.1 Primary Caregiver Parental Leave: Permanent employees designated as the primary caregiver of a newborn or newly adopted child are entitled to 16 weeks of fully paid parental leave.
+4.2 Secondary Caregiver Leave: Secondary caregivers receive 4 weeks of fully paid leave.
+4.3 Notice Period: Written notice must be submitted to HR at least 8 weeks prior to the anticipated commencement date.
+
+5. BEREAVEMENT AND COMPASSIONATE LEAVE
+5.1 In the unfortunate event of the death of an immediate family member (spouse, child, parent, sibling), employees are granted up to 5 consecutive paid bereavement leave days.
+5.2 For extended family members (grandparents, parents-in-law), 2 consecutive paid leave days are granted.
+5.3 Emergency Travel: Personal travel costs incurred during bereavement are not reimbursable under business travel policies; however, employees facing acute hardship may request an emergency travel advance through People Operations.
+
+6. UNPAID SABBATICAL LEAVE
+6.1 Employees with more than 3 years of continuous satisfactory service may apply for an unpaid career sabbatical of between 3 and 12 months with Managing Director approval.
