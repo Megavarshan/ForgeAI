@@ -1,13 +1,3 @@
----
-title: ForgeAI · The Agent That Builds Agents
-emoji: ⚡
-colorFrom: blue
-colorTo: indigo
-sdk: gradio
-app_file: app.py
-pinned: false
----
-
 # ForgeAI · The Agent That Builds Agents
 
 > *A self-contained autonomous agent factory that converts a single-paragraph brief and raw document folder into a verified, tested, and self-optimizing production agent — with honest quality reporting and zero reliance on external API keys.*
