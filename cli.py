@@ -233,8 +233,9 @@ def cmd_regression(args):
 
 def cmd_ui(args):
     """Launch the Web UI console."""
-    console.print(f"[bold cyan]Starting ForgeAI Web Server at http://localhost:{args.port}[/bold cyan]")
-    uvicorn.run("forge.ui.app:app", host="0.0.0.0", port=args.port, reload=False)
+    host = getattr(args, "host", "127.0.0.1")
+    console.print(f"[bold cyan]Starting ForgeAI Web Server at http://{host}:{args.port}[/bold cyan]")
+    uvicorn.run("forge.ui.app:app", host=host, port=args.port, reload=False)
 
 
 def main():
@@ -266,7 +267,8 @@ def main():
 
     # ui
     p_ui = subparsers.add_parser("ui", help="Launch the Web UI and live chat runner")
-    p_ui.add_argument("--port", type=int, default=8000, help="Web server port")
+    p_ui.add_argument("--host", default="127.0.0.1", help="Web server host (default: 127.0.0.1)")
+    p_ui.add_argument("--port", type=int, default=8080, help="Web server port (default: 8080)")
 
     args = parser.parse_args()
     if not args.command:

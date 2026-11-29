@@ -1,3 +1,13 @@
+---
+title: ForgeAI · The Agent That Builds Agents
+emoji: ⚡
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+app_file: app.py
+pinned: false
+---
+
 # ForgeAI · The Agent That Builds Agents
 
 > *A self-contained autonomous agent factory that converts a single-paragraph brief and raw document folder into a verified, tested, and self-optimizing production agent — with honest quality reporting and zero reliance on external API keys.*
@@ -204,3 +214,11 @@ In technical marine spares procurement, catalogue lookups and multi-tier pricing
 - Multi-document tax synthesis combining Singapore port customs GST (7%) with Korean shipyard depot shipping costs.
 
 This transparency provides engineering teams with actionable next steps (such as adding semantic query disambiguation prompts or multi-currency converters) rather than masking weaknesses behind superficial eval scores.
+
+---
+
+<p align="center">
+  <b>Made with ❤️ by Megavarshan</b><br>
+  <sub>ForgeAI · Autonomous Agent Factory & Self-Correcting Evals Framework</sub>
+</p>
+
